@@ -1,0 +1,58 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 30px;
+  font-family: Arial;
+  background: #f7f7fb;
+  color: #222;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+}
+.container {
+  background: #fff;
+  padding: 28px 36px;
+  border-radius: 12px;
+  text-align: center;
+  width: 320px;
+}
+h1 {
+  margin: 0 0 18px 0;
+  font-size: 18px;
+}
+.counter {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 8px 0 18px 0;
+  color: #2563eb;
+}
+.counter.full {
+  color: #ff3b30;
+}
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+button {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.message {
+  font-weight: 600;
+}
